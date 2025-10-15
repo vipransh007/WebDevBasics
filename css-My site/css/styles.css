@@ -1,0 +1,69 @@
+body{
+ margin: 0;
+ text-align: center;
+ font-family: 'Merriweather', serif;
+ background :beige
+}
+
+h1{
+    color:  #fafafa;
+    width: 50%;
+    margin: 0 auto;
+    font-family: 'Sacramento', cursive;
+    line-height:2;
+
+}
+h2{
+    color: #66BFBF;
+    font-weight:bold;
+    text-align: center;
+}
+h3{
+    color: #11999E;
+}
+a
+{
+    color: #11999E;
+}
+
+.top{
+    background-color:black;
+     padding-top: 100px;
+     position: relative;
+}
+
+.student{
+    text-decoration: underline;
+}
+.bottomcloud{
+    position: absolute;
+    left: 300px;
+    width: 200px;
+
+}
+.bottomcloud1{
+    position: absolute;
+    right: 300px;
+    top: 100px;
+    width: 200px; 
+}
+
+.skill-row{
+    margin:100px auto 100px auto;
+    width: 50%;
+    text-align: left;
+}
+.skillimage{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    float: left;
+    margin-right: 100px;
+}
+.chillies{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    float: right;
+    margin-right: 100px;
+}

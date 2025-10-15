@@ -1,0 +1,13 @@
+h1, h2{
+    color: blueviolet;
+}
+.box > p{
+    color: rgb(162, 14, 14);
+
+}
+
+
+.box li{
+    color: rgb(83, 49, 4);
+}
+/*chaning selector

@@ -1,0 +1,41 @@
+.btn{
+  height: 200px;
+  width: 200px;
+  margin: 30px;
+  border: 10px black solid;
+  border-radius: 20%;
+  display: inline-block;
+}
+.container{
+  display:inline-block;
+
+}
+#level-title{
+  font-size: 3rem;
+  font-family: 'Press Start 2P', cursive; 
+  color: #FEF2BF;
+}
+.red{
+ background-color:red;
+}
+.blue{
+  background-color:blue;
+}
+.yellow{
+  background-color: yellow;
+}
+.green{
+  background-color:green;
+ }
+body{
+  background-color:  #011F3F;
+  text-align: center;
+}
+.pressed {
+  box-shadow: 0 0 20px white;
+  background-color: grey;
+}
+.game-over {
+  background-color: red;
+  opacity: 0.8;
+}
